@@ -1,2 +1,2 @@
 # flowtracker
-FlowTracker is a modern operations visibility platform designed to streamline procurement, project tracking, vendor management, purchase orders, receiving, and material workflows. It demonstrates modern web development, dashboard design, and operational problem-solving for manufacturing, logistics, and supply chain environments.
+FlowTracker is a next-generation operations management platform focused on improving visibility across projects, procurement, purchasing, vendors, inventory, and receiving. Designed to bridge operational workflows with modern dashboard technology, providing teams with real-time insights, actionable data, and streamlined collaboration.
